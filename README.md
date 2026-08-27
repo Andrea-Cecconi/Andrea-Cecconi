@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there, I'm Andrea! 👋
 
-<!--
-**Andrea-Cecconi/Andrea-Cecconi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**BSc Computer Science Student @ Università di Pisa | Aspiring AI Engineer**
 
-Here are some ideas to get you started:
+I am a first-year Computer Science student deeply passionate about Artificial Intelligence. I am currently focused on building a rock-solid foundation in software engineering and mathematics, blending rigorous academic theory with hands-on technological exploration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 **Current Focus & Stack:**
+* **Languages:** Python (OOP & Data Manipulation), C/C++
+* **Core Studies:** Algorithms & Data Structures, Linear Algebra, Mathematical Analysis 
+* **Exploring:** LLM integrations, prompt engineering, and workflow automation.
+
+🗺️ **My AI Roadmap:**
+* **Year 1:** Mastering Python, algorithmic logic, and crushing university exams.
+* **Year 2:** Transitioning into Data Science and Machine Learning fundamentals.
+* **Year 3:** Specializing in Deep Learning (PyTorch) and AI-driven experimental research.
+
+📫 **Let's Connect:**
+* [LinkedIn](www.linkedin.com/in/andrea-cecconi-4998742a1)
+* Drop me an email: [cecconiandrea06@gmail.com](mailto:cecconiandrea06@gmail.com)
