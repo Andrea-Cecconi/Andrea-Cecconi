@@ -15,5 +15,5 @@ I am a first-year Computer Science student deeply passionate about Artificial In
 * **Year 3:** Specializing in Deep Learning (PyTorch) and AI-driven experimental research.
 
 📫 **Let's Connect:**
-* [LinkedIn](www.linkedin.com/in/andrea-cecconi-4998742a1)
+* [LinkedIn](https://www.linkedin.com/in/andrea-cecconi-4998742a1/)
 * Drop me an email: [cecconiandrea06@gmail.com](mailto:cecconiandrea06@gmail.com)
