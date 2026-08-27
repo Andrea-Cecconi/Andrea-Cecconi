@@ -5,7 +5,7 @@
 I am a first-year Computer Science student deeply passionate about Artificial Intelligence. I am currently focused on building a rock-solid foundation in software engineering and mathematics, blending rigorous academic theory with hands-on technological exploration.
 
 🛠 **Current Focus & Stack:**
-* **Languages:** Python (OOP & Data Manipulation), C/C++
+* **Languages:** Python (OOP & Data Manipulation), C/C++, JavaScript/TypeScript
 * **Core Studies:** Algorithms & Data Structures, Linear Algebra, Mathematical Analysis 
 * **Exploring:** LLM integrations, prompt engineering, and workflow automation.
 
