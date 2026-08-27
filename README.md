@@ -1,6 +1,6 @@
 ## Hi there, I'm Andrea! 👋
 
-**BSc Computer Science Student @ Università di Pisa | Aspiring AI Engineer**
+**BSc Computer Science Student @Unipisa | Aspiring AI Engineer**
 
 I am a first-year Computer Science student deeply passionate about Artificial Intelligence. I am currently focused on building a rock-solid foundation in software engineering and mathematics, blending rigorous academic theory with hands-on technological exploration.
 
