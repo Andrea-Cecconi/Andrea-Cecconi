@@ -5,8 +5,8 @@
 I am a second-year Computer Science student deeply passionate about Artificial Intelligence. I am currently focused on building a rock-solid foundation in software engineering and mathematics, blending rigorous academic theory with hands-on technological exploration.
 
 🛠 **Current Focus & Stack:**
-* **Languages:** Python, C/C++, JavaScript/TypeScript, Java
-* **Core Studies:** Algorithms & Data Structures, Linear Algebra, Mathematical Analysis, Lab. I(JS,TS), Computer Science Foundamentals, Operational Research,                     Programming Paradigms, Lab. II(C, Java, Python), Architectures and operating systems, Information Theory
+* **Languages:** Python, C/C++, JavaScript/TypeScript, Java, PhP, SQL.
+* **Core Studies:** Algorithms & Data Structures, Linear Algebra, Mathematical Analysis, Lab. I(JS,TS), Computer Science Foundamentals, Operational Research, Programming Paradigms (OCaml), Lab. II(C, Java, Python), Architectures and operating systems, Information Theory.
 * **Exploring:** LLM integrations, prompt engineering, and workflow automation, following RIZZO AI Academy on Discord.
 
 📫 **Let's Connect:**
